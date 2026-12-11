@@ -89,8 +89,17 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - [ ] Executar build e testar versão legada nos ambientes de publicação; verificar caminhos absolutos e disponibilidade do fetch Git no Cloudflare.
 - [ ] Confirmar nomenclatura da nova versão: package.json atual indica 4.7.0; proposta 5.0, ainda não aplicada.
 
+## Alpha 2 — reformulação Bento Grid
+- [x] Substituir hero tradicional por painel Bento com foto original, navegação e projetos.
+- [x] Recuperar oito capturas existentes na vitrine compacta e criar páginas individuais iniciais por hash.
+- [x] Recuperar inventário de oito recomendações e nove trajetórias existentes.
+- [ ] Validar visual e build nos dois hosts; confirmar imagens e links.
+- [ ] Capturar telas de Teclabs Logística, PoteCerto e Jarvis; criar animações funcionais específicas.
+- [ ] Consolidar novos depoimentos após autorização de publicação; não armazenar prints privados no repositório público.
+- [ ] Compactar demais seções e revisar navegação, acessibilidade e métricas.
+
 ## Onde paramos
-Alpha visual implementada em develop/v3: fotografia original, paleta tecnológica, vitrine inicial conceitual animada, Laboratório do Pardal, links Teclabs Info e rodapé legado. Script de build legado inclui retorno à home. CI de validação criado para os dois caminhos de hospedagem; resultado ainda pendente. Próximo passo: verificar CI, corrigir falhas, revisar visual e disponibilizar preview. Main mantém a interface anterior.
+Alpha 2 implementada parcialmente em develop/v3: home Bento, vitrine compacta com capturas existentes e fichas individuais iniciais. Build e revisão visual pendentes. Main não alterada nesta etapa.
 
 ## Implementação Alpha — 11/12/2026
 - [x] Implementar primeira identidade visual e vitrine inicial em develop/v3.
