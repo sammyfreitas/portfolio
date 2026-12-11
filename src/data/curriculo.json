@@ -31,14 +31,16 @@
   ],
   "experiencias": [
     {
-      "periodo": "2020 — atual",
-      "titulo": "CarrierWeb • Engenharia de Software",
-      "descricao": "Integrações de rastreadores, telemetria, sensores, protocolos, homologação e automações.",
+      "periodo": "2025 — atual",
+      "titulo": "Firjan • Comitê de Diversidade e Inclusão",
+      "descricao": "Iniciativas de diversidade, equidade, inclusão, pertencimento e acessibilidade.",
       "categorias": [
-        "tecnologia",
-        "engenharia",
-        "dados"
-      ]
+        "educacao",
+        "administracao",
+        "comunicacao"
+      ],
+      "logoDomain": "firjan.com.br",
+      "logoInitials": "F"
     },
     {
       "periodo": "2023 — atual",
@@ -49,17 +51,21 @@
         "tecnologia",
         "dados",
         "administracao"
-      ]
+      ],
+      "logoDomain": "firjan.com.br",
+      "logoInitials": "F"
     },
     {
-      "periodo": "2025 — atual",
-      "titulo": "Firjan • Comitê de Diversidade e Inclusão",
-      "descricao": "Iniciativas de diversidade, equidade, inclusão, pertencimento e acessibilidade.",
+      "periodo": "2020 — atual",
+      "titulo": "CarrierWeb • Engenharia de Software",
+      "descricao": "Integrações de rastreadores, telemetria, sensores, protocolos, homologação e automações.",
       "categorias": [
-        "educacao",
-        "administracao",
-        "comunicacao"
-      ]
+        "tecnologia",
+        "engenharia",
+        "dados"
+      ],
+      "logoDomain": "carrierweb.com.br",
+      "logoInitials": "CW"
     },
     {
       "periodo": "2020 — 2022",
@@ -68,7 +74,9 @@
       "categorias": [
         "tecnologia",
         "engenharia"
-      ]
+      ],
+      "logoDomain": "fleetdesk.com.br",
+      "logoInitials": "FD"
     },
     {
       "periodo": "2014 — 2018",
@@ -77,7 +85,9 @@
       "categorias": [
         "administracao",
         "comunicacao"
-      ]
+      ],
+      "logoDomain": null,
+      "logoInitials": "F2C"
     },
     {
       "periodo": "2011 — 2014",
@@ -86,7 +96,9 @@
       "categorias": [
         "administracao",
         "dados"
-      ]
+      ],
+      "logoDomain": null,
+      "logoInitials": "ML"
     },
     {
       "periodo": "2006 — 2011",
@@ -96,7 +108,9 @@
         "administracao",
         "dados",
         "tecnologia"
-      ]
+      ],
+      "logoDomain": "vale.com",
+      "logoInitials": "V"
     }
   ],
   "formacoes": [
