@@ -400,7 +400,7 @@
     "id": "lab-redes",
     "name": "Laboratório de Redes",
     "description": "Laboratório interativo de endereçamento IP, cálculo de hosts e subnetting VLSM.",
-    "site": null,
+    "site": "https://sammyfreitas.github.io/laboratorio-virtual-redes/",
     "repo": null,
     "category": "EdTech",
     "featured": false,
