@@ -126,3 +126,8 @@ Alpha 2 implementada parcialmente em develop/v3: home Bento, vitrine compacta co
 
 ## Regra de continuidade
 Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositório. Ao finalizar, atualizar checkboxes, data, histórico, bloqueios e próximo passo. Não marcar tarefas como concluídas sem verificar o resultado.
+
+## Alpha 2 — redução da rolagem
+- [x] Remover linha do tempo duplicada da home e redirecionar trajetória ao currículo independente.
+- [x] Compactar chamada do currículo com links externos.
+- [ ] Validar navegação e preservar histórico completo na página curricular; revisar demais seções longas.
