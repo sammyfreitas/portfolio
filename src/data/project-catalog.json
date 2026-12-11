@@ -77,7 +77,8 @@
     "verification": "pending",
     "technologies": [],
     "version": null,
-    "status": null
+    "status": null,
+    "hardwareFeatured": true
   },
   {
     "id": "jarvis",
@@ -158,5 +159,70 @@
     "technologies": [],
     "version": null,
     "status": null
+  },
+  {
+    "id": "smart-laundry",
+    "name": "Smart Laundry",
+    "category": "Hardware, IoT e automação",
+    "description": "Sensor de vibração na máquina de lavar, painel ESP32 e aviso Alexa ao terminar a lavagem.",
+    "status": "Em construção",
+    "technologies": [
+      "ESP32",
+      "Sensor de vibração",
+      "Alexa"
+    ],
+    "featured": false,
+    "hardwareFeatured": true,
+    "provisionalName": true,
+    "verification": "pending",
+    "site": null,
+    "repo": null
+  },
+  {
+    "id": "petguard",
+    "name": "PetGuard",
+    "category": "Hardware, IoT e automação",
+    "description": "Monitoramento de porta aberta/fechada e aviso Alexa para verificar se os gatos saíram.",
+    "status": "Projeto proposto",
+    "technologies": [
+      "Sensor de porta",
+      "Alexa"
+    ],
+    "featured": false,
+    "hardwareFeatured": true,
+    "provisionalName": true,
+    "verification": "pending",
+    "site": null,
+    "repo": null
+  },
+  {
+    "id": "smart-water",
+    "name": "Smart Water",
+    "category": "Hardware, IoT e automação",
+    "description": "Monitoramento de nível de água e automação de bomba.",
+    "status": null,
+    "technologies": [
+      "Arduino"
+    ],
+    "featured": false,
+    "hardwareFeatured": true,
+    "provisionalName": true,
+    "verification": "pending",
+    "site": null,
+    "repo": null
+  },
+  {
+    "id": "solar-beach",
+    "name": "Solar Beach",
+    "category": "Hardware, IoT e automação",
+    "description": "Conceito de guarda-sol com placa solar flexível e carregamento de dispositivos.",
+    "status": "Conceito",
+    "technologies": [],
+    "featured": false,
+    "hardwareFeatured": true,
+    "provisionalName": true,
+    "verification": "pending",
+    "site": null,
+    "repo": null
   }
 ]
