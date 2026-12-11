@@ -155,3 +155,5 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [x] Recuperar cinco registros de prêmios e títulos do Lattes exportado em 07/10/2026 e incluir no currículo, distinguindo bolsas, reconhecimento, mentoria e banca.
 - [x] Incluir candidaturas LED de Vitrine de Projetos e AfroEduca, conforme README anterior.
 - [ ] Consolidar voluntariado, menções honrosas, palestras e reconhecimento literário com fontes e datas; validar deploy.
+
+- Currículo: reordenadas experiências atuais (Comitê, Docência, CarrierWeb, FleetDesk), incluídos ícones de empresas e registro de jurado Maracannes 2026. Pendentes validação visual, logotipos oficiais e deploy.
