@@ -399,7 +399,7 @@
   {
     "id": "lab-redes",
     "name": "Laboratório de Redes",
-    "description": "Experimentação didática de redes de computadores.",
+    "description": "Laboratório interativo de endereçamento IP, cálculo de hosts e subnetting VLSM.",
     "site": null,
     "repo": null,
     "category": "EdTech",
