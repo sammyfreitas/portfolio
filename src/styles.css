@@ -84,3 +84,14 @@ body.panel-open{overflow:hidden}.detail-overlay{position:fixed;inset:0;z-index:1
 @media(max-width:850px){.bento-home,.bento-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.bento-intro{grid-row:auto;min-height:320px}.bento-gallery{grid-auto-rows:165px}}
 @media(max-width:480px){.bento-home,.bento-gallery{gap:9px}.bento-intro{padding:18px;min-height:290px}.bento-intro h1{font-size:40px}.bento-nav{padding:12px}.bento-label{padding:10px}.bento-tile{min-height:140px}.bento-gallery{grid-auto-rows:145px}}
 @media(prefers-reduced-motion:reduce){.bento-tile,.bento-tile img,.bento-nav{transition:none!important;transform:none!important}}
+
+/* Atmospheric project backgrounds, revealed on interaction */
+.bento-tile img{opacity:.48;filter:saturate(.8);transition:opacity .45s,filter .45s,transform .65s}
+.bento-tile:after{background:linear-gradient(145deg,#12465b88 0%,#102b4070 45%,#071321ed 100%);transition:opacity .45s}
+.bento-tile:hover img,.bento-tile:focus-visible img{opacity:1;filter:saturate(1);transform:scale(1.035)}
+.bento-tile:hover:after,.bento-tile:focus-visible:after{opacity:.55}
+.bento-label{position:absolute;inset:0;padding:18px;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto;align-items:end;pointer-events:none}
+.bento-label small{grid-column:1/-1;grid-row:1;justify-self:start;align-self:start;background:#0b2038cc;border-radius:30px;padding:6px 11px;color:#d5f6ff;text-transform:uppercase;letter-spacing:.09em;font-size:10px}
+.bento-label strong{grid-column:1;grid-row:3;align-self:center;text-shadow:0 2px 12px #000;font-weight:600}
+.bento-label span{grid-column:2;grid-row:3;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#c5f5ff;color:#092637;font-size:20px;box-shadow:0 4px 16px #0004}
+@media(prefers-reduced-motion:reduce){.bento-tile img,.bento-tile:after{transition:none!important}}
