@@ -184,3 +184,9 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [x] Incluir FabLab, corte a laser, LightBurn e operação de mini impressora 3D nas hard skills; não atribuir modelagem 3D ou CAD.
 - [ ] Recuperar imagens conceituais originais dos projetos de hardware e IoT e integrar às fichas e miniaturas, identificando conceito versus protótipo real.
 - [ ] Validar renderização e publicação Alpha.
+
+### Auditoria inicial de páginas
+- [x] Conferir 21 registros narrativos e roteamento individual no código.
+- [x] Centralizar URL Teclabs Logística e ajustar reinicialização de página e movimento reduzido.
+- [ ] Confirmar arquivos de imagem binários e renderização em navegador; leitura pelo conector não confirmou os assets.
+- [ ] Executar CI/build e testes visuais de cada página; não considerar auditoria estática como aprovação final.
