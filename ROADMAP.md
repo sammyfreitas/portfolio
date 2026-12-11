@@ -3,6 +3,7 @@
 Atualização: 11/12/2026
 
 ## Decisões aprovadas
+- Integrar Teclabs Info (https://teclabsinfo.com.br/) como iniciativa tecnológica pessoal de Anthony: link no cabeçalho, identificação na apresentação e acesso institucional no rodapé. Validar destino antes da publicação.
 - Manter acesso permanente e discreto ao Portfólio Legado no canto inferior direito do rodapé, apontando para old/ com caminho compatível com ambos os hosts. Incluir retorno à versão atual na página legada, sem modificar o snapshot original.
 - Preservar a fotografia original de Anthony em destaque na apresentação principal; não substituir por avatar ou monograma. Integrar a foto à identidade tecnológica com elementos gráficos discretos. Manter AF como favicon e marca complementar.
 - Combinar Tecnologia e Identidade Profissional com Vitrine de Projetos.
