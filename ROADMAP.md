@@ -26,7 +26,7 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 ## 3.0 — Preservação e inventário
 - [x] Direção visual e seleção de destaques aprovadas.
 - [x] Roadmap inicial documentado.
-- [ ] Confirmar snapshot da versão atual e criar branch de desenvolvimento.
+- [x] Criar branch de preservação `archive/pre-v3` e branch de desenvolvimento `develop/v3`.
 - [ ] Criar pasta old/ navegável, preservando código, assets e comportamento; ajustar caminhos e build sem alterar a versão original arquivada.
 - [ ] Inventariar repositórios, projetos, links, tecnologias, status e autoria.
 - [ ] Validar títulos acadêmicos, certificados e datas.
@@ -60,11 +60,20 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - [ ] Validar versão de desenvolvimento antes de publicar.
 - [ ] Registrar changelog e procedimento de rollback.
 
+## Inspeção técnica — 11/12/2026
+- [x] Inspecionar package.json, Vite, App.jsx, entrada e workflow de publicação.
+- [x] Implementar build legado em `develop/v3` usando snapshot fixo `2443302fdb806c02e2b88709d905f116924ed649` e saída `dist/old/`.
+- [x] Criar catálogo inicial dos dez destaques em `src/data/project-catalog.json` (links e metadados ainda precisam de validação; não integrado à interface).
+- [ ] Executar build e testar versão legada nos ambientes de publicação; verificar caminhos absolutos e disponibilidade do fetch Git no Cloudflare.
+- [ ] Confirmar nomenclatura da nova versão: package.json atual indica 4.7.0; proposta 5.0, ainda não aplicada.
+
 ## Onde paramos
-Planejamento aprovado; ainda não iniciada a reformulação visual. Próximo passo: preservar a versão atual, inspecionar estrutura/build e implementar old/ antes de alterar a home.
+Planejamento aprovado; ainda não iniciada a reformulação visual. Branches de preservação e desenvolvimento criadas. Próximo passo: testar build legado, validar catálogo e então implementar a nova home. Código de preparação está somente em develop/v3.
 
 ## Histórico
 - 11/12/2026: compatibilidade dos três endereços reportada pelo proprietário; direção visual híbrida aprovada; dez destaques selecionados; roadmap inicial criado.
+
+- 11/12/2026: branches `archive/pre-v3` e `develop/v3` criadas; nenhuma alteração visual em produção.
 
 ## Regra de continuidade
 Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositório. Ao finalizar, atualizar checkboxes, data, histórico, bloqueios e próximo passo. Não marcar tarefas como concluídas sem verificar o resultado.
