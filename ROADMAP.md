@@ -98,6 +98,16 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - [ ] Consolidar novos depoimentos após autorização de publicação; não armazenar prints privados no repositório público.
 - [ ] Compactar demais seções e revisar navegação, acessibilidade e métricas.
 
+## Alpha 2 — refinamento após avaliação visual
+- [x] Alinhar título MovieIA à direita e ajustar degradê.
+- [x] Mover ações e tecnologias das fichas para antes da captura.
+- [x] Unificar áreas e experiência aplicada, removendo seção duplicada.
+- [x] Redesenhar currículo em rota independente, com abertura em nova aba pelos blocos e links LinkedIn/Lattes no topo.
+- [x] Atualizar registros acadêmicos principais e separar cursos livres.
+- [ ] Substituir captura Deezer pelo print com resultados; conector atual aceita apenas texto UTF-8, não foi realizado upload binário.
+- [ ] Completar inventário acadêmico e conferir datas, certificados, artigos e TCC.
+- [ ] Validar build, navegação, alinhamentos e impressão PDF no navegador.
+
 ## Onde paramos
 Alpha 2 implementada parcialmente em develop/v3: home Bento, vitrine compacta com capturas existentes e fichas individuais iniciais. Build e revisão visual pendentes. Main não alterada nesta etapa.
 
