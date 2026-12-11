@@ -1,6 +1,6 @@
 // Build the immutable legacy snapshot alongside the new portfolio.
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, cpSync, rmSync, existsSync } from 'node:fs'
+import { mkdtempSync, cpSync, rmSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 
@@ -9,7 +9,7 @@ const root = process.cwd()
 const temp = mkdtempSync(join(tmpdir(), 'portfolio-legacy-'))
 const checkout = join(temp, 'source')
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
-const run = (cmd, args, cwd = root) => execFileSync(cmd, args, { cwd, stdio: 'inherit' })
+const run = (cmd, args, cwd = root) => execFileSync(cmd, args, { cwd, stdio: 'inherit', shell: process.platform === 'win32' && cmd === npm })
 const base = process.env.CF_PAGES === '1' ? '/old/' : '/portfolio/old/'
 try {
   run('git', ['fetch', '--no-tags', 'origin', 'refs/heads/archive/pre-v3'])
@@ -20,6 +20,9 @@ try {
   rmSync(output, { recursive: true, force: true })
   cpSync(join(checkout, 'dist'), output, { recursive: true })
   if (!existsSync(join(output, 'index.html'))) throw new Error('Legacy index missing')
+  const index = join(output, 'index.html')
+  const html = readFileSync(index, 'utf8')
+  writeFileSync(index, html.replace('</body>', '<a href="../" style="position:fixed;bottom:12px;right:12px;z-index:9999;background:#091321;color:#fff;padding:10px 16px;border-radius:8px;font:14px system-ui">Voltar ao portfólio atual</a></body>'))
   console.log('Legacy portfolio built at ' + base)
 } finally {
   if (existsSync(checkout)) run('git', ['worktree', 'remove', '--force', checkout])
