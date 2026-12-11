@@ -171,3 +171,11 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [ ] Criar animações funcionais específicas para cada projeto: rotas, fluxos de pedidos, pacotes de rede, sensores, buscas, gráficos e jogos; preferir SVG/CSS ou vídeos WebM/MP4 de capturas reais, com controles e alternativa estática.
 - [ ] Manter home compacta e ampla, carregar mídias sob demanda, respeitar prefers-reduced-motion e não iniciar áudio automaticamente.
 - [ ] Aplicar o padrão a todo catálogo, incluindo projetos profissionais com descrições públicas autorizadas e sem dados internos.
+
+### Implementação inicial dos cases
+- [x] Criar dados narrativos para 21 projetos e experiências.
+- [x] Integrar desafio, solução, impacto/participação e estágio às páginas individuais.
+- [x] Incorporar a demonstração SVG de roteirização aprovada pelo usuário, com botão de reprodução e progresso.
+- [x] Preencher PoteCerto com arquitetura proposta e linkar projetos do Pardal.
+- [ ] Validar build, renderização e publicação Alpha; conferir navegação e responsividade.
+- [ ] Completar prints reais, galerias, links individuais de laboratórios, demo Bella Massas e animações dos demais cases.
