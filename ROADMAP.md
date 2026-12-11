@@ -60,8 +60,15 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - [ ] Validar versão de desenvolvimento antes de publicar.
 - [ ] Registrar changelog e procedimento de rollback.
 
+## Inspeção técnica — 11/12/2026
+- [x] Inspecionar package.json, Vite, App.jsx, entrada e workflow de publicação.
+- [x] Implementar build legado em `develop/v3` usando snapshot fixo `2443302fdb806c02e2b88709d905f116924ed649` e saída `dist/old/`.
+- [x] Criar catálogo inicial dos dez destaques em `src/data/project-catalog.json` (links e metadados ainda precisam de validação; não integrado à interface).
+- [ ] Executar build e testar versão legada nos ambientes de publicação; verificar caminhos absolutos e disponibilidade do fetch Git no Cloudflare.
+- [ ] Confirmar nomenclatura da nova versão: package.json atual indica 4.7.0; proposta 5.0, ainda não aplicada.
+
 ## Onde paramos
-Planejamento aprovado; ainda não iniciada a reformulação visual. Branches de preservação e desenvolvimento criadas. Próximo passo: inspecionar estrutura/build e implementar old/ antes de alterar a home.
+Planejamento aprovado; ainda não iniciada a reformulação visual. Branches de preservação e desenvolvimento criadas. Próximo passo: testar build legado, validar catálogo e então implementar a nova home. Código de preparação está somente em develop/v3.
 
 ## Histórico
 - 11/12/2026: compatibilidade dos três endereços reportada pelo proprietário; direção visual híbrida aprovada; dez destaques selecionados; roadmap inicial criado.
