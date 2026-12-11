@@ -156,10 +156,10 @@
     "Link e estágio em validação"
   ],
   "lab-redes": [
-    "Praticar conceitos técnicos em ambiente educacional.",
-    "Experimentação didática de redes de computadores.",
-    "Apoiar experimentação e aprendizagem; resultados ainda não quantificados.",
-    "Link e estágio em validação"
+    "Praticar endereçamento IP e dimensionamento de sub-redes.",
+    "Ferramentas didáticas para cálculo de hosts e VLSM (máscaras de comprimento variável).",
+    "Apoiar exercícios de planejamento de endereçamento e divisão de redes.",
+    "URL e demais funcionalidades em validação"
   ],
   "lab-seguranca": [
     "Praticar conceitos técnicos em ambiente educacional.",
