@@ -179,3 +179,8 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [x] Preencher PoteCerto com arquitetura proposta e linkar projetos do Pardal.
 - [ ] Validar build, renderização e publicação Alpha; conferir navegação e responsividade.
 - [ ] Completar prints reais, galerias, links individuais de laboratórios, demo Bella Massas e animações dos demais cases.
+
+### FabLab e imagens conceituais
+- [x] Incluir FabLab, corte a laser, LightBurn e operação de mini impressora 3D nas hard skills; não atribuir modelagem 3D ou CAD.
+- [ ] Recuperar imagens conceituais originais dos projetos de hardware e IoT e integrar às fichas e miniaturas, identificando conceito versus protótipo real.
+- [ ] Validar renderização e publicação Alpha.
