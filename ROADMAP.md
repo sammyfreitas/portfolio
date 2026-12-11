@@ -190,3 +190,9 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [x] Centralizar URL Teclabs Logística e ajustar reinicialização de página e movimento reduzido.
 - [ ] Confirmar arquivos de imagem binários e renderização em navegador; leitura pelo conector não confirmou os assets.
 - [ ] Executar CI/build e testes visuais de cada página; não considerar auditoria estática como aprovação final.
+
+### Alpha — índice e demonstrações
+- [x] CI anterior (run 46) concluído com sucesso.
+- [x] Índice navegável dos 21 cases e 14 fluxos conceituais acionados pelo visitante; gráficos ilustrativos em PoteCerto, Smart Laundry e CriptoFind.
+- [ ] Confirmar CI da nova revisão e deploy Cloudflare; validar cada rota no navegador.
+- [ ] Recuperar capturas reais, imagens conceituais originais, demo Bella e links dos laboratórios; ampliar inventário. Refinamento visual individual após validação funcional.
