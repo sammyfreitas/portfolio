@@ -159,3 +159,5 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - Currículo: reordenadas experiências atuais (Comitê, Docência, CarrierWeb, FleetDesk), incluídos ícones de empresas e registro de jurado Maracannes 2026. Pendentes validação visual, logotipos oficiais e deploy.
 
 - Currículo: Railway e GitHub Pages, hard skills e soft skills, barras animadas com contagem derivada do catálogo inicial e rotas de competências com classificação múltipla. Pendentes: inventário completo, revisão das tags, inclusão de projetos QA com autoria/participação diferenciada, ícones adicionais e validação de build/deploy.
+
+- Layout amplo aprovado: largura máxima 1800px, margens fluidas, espaçamento vertical reduzido, aplicado ao portfólio Alpha. Card Teclabs com prévia incorporada e fundo degradê; currículo com circuitos animados e reduced motion. Validar incorporação do site, responsividade e deploy; substituir por captura real se iframe bloqueado. Legado preservado.
