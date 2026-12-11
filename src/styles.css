@@ -125,3 +125,24 @@ body.panel-open{overflow:hidden}.detail-overlay{position:fixed;inset:0;z-index:1
 .cv-company-title{display:flex;align-items:center;gap:9px}.cv-company-logo{position:relative;display:inline-grid;place-items:center;width:26px;height:26px;flex:0 0 26px;border-radius:6px;background:#fff;color:#16354b;font-size:9px;font-weight:700;overflow:hidden}.cv-company-logo img{position:absolute;inset:2px;background:white;object-fit:contain}.cv-company-logo img[hidden]{display:none}
 
 .cv-skill-section{margin:28px 0}.cv-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px}.cv-bar{display:block;text-decoration:none;padding:8px 0}.cv-bar>span{display:flex;justify-content:space-between;gap:12px;font-size:14px}.cv-bar strong{color:#22b8d0}.cv-bar-track{height:9px;border-radius:8px;background:#64748b33;overflow:hidden;margin-top:8px}.cv-bar-track i{display:block;height:100%;background:linear-gradient(90deg,#087da5,#22d3ee);border-radius:8px;transition:width .8s ease}.cv-bar:hover .cv-bar-track{outline:1px solid #22d3ee}@media(max-width:650px){.cv-bars{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.cv-bar-track i{transition:none}}
+
+/* Wide responsive layout — Alpha */
+:root{--wide-container:1800px;--wide-gutter:clamp(18px,5vw,96px)}
+@media screen{
+.section,.resume-editorial{width:100%;max-width:var(--wide-container);box-sizing:border-box;padding-inline:var(--wide-gutter)}
+.section{padding-block:clamp(32px,4vw,64px)}
+.hero,.skills,.career,.internal-hero,.topbar,.v5-footer,footer{padding-inline:max(var(--wide-gutter),calc((100vw - var(--wide-container))/2 + var(--wide-gutter)))}
+.resume-editorial .section{padding-inline:0}
+.testimonial-stage,.engineering{max-width:none}
+.bento-home{padding-block:28px!important}
+}
+.bento-cv,.bento-teclabs,.resume-banner{position:relative;isolation:isolate;overflow:hidden}
+.bento-cv:before,.resume-banner:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(90deg,transparent 46%,#22d3ee55 47%,#22d3ee55 49%,transparent 50%),linear-gradient(0deg,transparent 46%,#22d3ee44 47%,#22d3ee44 49%,transparent 50%),radial-gradient(circle,#67e8f9aa 1.5px,transparent 2.5px);background-size:72px 48px,72px 48px,72px 48px;mask-image:linear-gradient(90deg,transparent,#000);animation:circuit-flow 8s linear infinite;opacity:.55}
+@keyframes circuit-flow{to{background-position:72px 48px,72px 48px,72px 48px}}
+.teclabs-preview{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(135deg,#16465a,#0b1422)}
+.teclabs-preview iframe{width:1200px;height:650px;border:0;transform:scale(.42);transform-origin:top left;opacity:.45;pointer-events:none}
+.teclabs-preview:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#081321ee,transparent)}
+.bento-teclabs{color:#f1f5f9}
+@media screen and (max-width:650px){.section,.resume-editorial{padding-inline:18px}.topbar{padding-inline:18px}.resume-editorial .section{padding-inline:0}}
+@media(prefers-reduced-motion:reduce){.bento-cv:before,.resume-banner:before{animation:none}}
+@media print{.resume-banner:before{display:none}}
