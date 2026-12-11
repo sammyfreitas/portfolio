@@ -3,6 +3,7 @@
 Atualização: 11/12/2026
 
 ## Decisões aprovadas
+- Preservar a fotografia original de Anthony em destaque na apresentação principal; não substituir por avatar ou monograma. Integrar a foto à identidade tecnológica com elementos gráficos discretos. Manter AF como favicon e marca complementar.
 - Combinar Tecnologia e Identidade Profissional com Vitrine de Projetos.
 - Miniaturas animadas demonstrando funcionalidades reais, com alternativa estática e respeito a reduced motion.
 - Preservar integralmente o portfólio atual antes de reformular.
