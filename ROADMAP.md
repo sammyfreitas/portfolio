@@ -1,0 +1,70 @@
+# Roadmap — Portfólio Anthony Freitas v3.0
+
+Atualização: 11/12/2026
+
+## Decisões aprovadas
+- Combinar Tecnologia e Identidade Profissional com Vitrine de Projetos.
+- Miniaturas animadas demonstrando funcionalidades reais, com alternativa estática e respeito a reduced motion.
+- Preservar integralmente o portfólio atual antes de reformular.
+- Manter compatibilidade com portfolio.teclabsinfo.com.br, portfolio-pjz.pages.dev e sammyfreitas.github.io/portfolio/.
+- Manter este arquivo atualizado a cada etapa: concluído, em andamento, pendências, próximo passo e histórico.
+
+## Destaques da home
+1. Teclabs Logística
+2. Laboratórios Virtuais
+3. Bella Massas
+4. AfroEduca
+5. PoteCerto
+6. Ecossistema Jarvis
+7. Portal QDB
+8. MovieIA
+9. Deezer
+10. CriptoFind
+
+Demais projetos permanecem no catálogo completo, com filtros e estudos de caso. Usar dados fictícios em demonstrações de sistemas privados; não expor dados pessoais, credenciais ou informações de clientes.
+
+## 3.0 — Preservação e inventário
+- [x] Direção visual e seleção de destaques aprovadas.
+- [x] Roadmap inicial documentado.
+- [ ] Confirmar snapshot da versão atual e criar branch de desenvolvimento.
+- [ ] Criar pasta old/ navegável, preservando código, assets e comportamento; ajustar caminhos e build sem alterar a versão original arquivada.
+- [ ] Inventariar repositórios, projetos, links, tecnologias, status e autoria.
+- [ ] Validar títulos acadêmicos, certificados e datas.
+
+## 3.1 — Identidade e estrutura
+- [ ] Criar layout responsivo, identidade profissional e vitrine, com temas claro/escuro.
+- [ ] Organizar home, catálogo, carreira, formação, pesquisa, impacto, GameLab e contato.
+- [ ] Revisar favicon, navegação, acessibilidade e desempenho.
+
+## 3.2 — Vitrine
+- [ ] Capturar interfaces reais e criar miniaturas animadas dos dez destaques.
+- [ ] Criar fichas com problema, solução, tecnologias, status, autoria e links verificados.
+- [ ] Incluir demais projetos, jogos, bootcamps e experimentos.
+
+## 3.3 — Currículo e pesquisa
+- [ ] Atualizar experiência profissional e formação.
+- [ ] Registrar pós UniCesumar em Ciência de Dados e Docência do Ensino Superior concluídas.
+- [ ] Registrar MBA Faculeste Telecomunicações/Redes/IoT em andamento, TCC previsto para janeiro e conclusão prevista fevereiro de 2027; confirmar títulos exatos dos dois artigos e TCC.
+- [ ] Registrar mestrado UNINOVE 2026–2028, Informática e Gestão do Conhecimento, LP2 Sistemas Inteligentes.
+- [ ] Atualizar cursos, incluindo Hashtag Impressionador, distinguindo concluídos e em andamento.
+- [ ] Validar currículo, produção acadêmica e links LinkedIn/Lattes.
+
+## 3.4 — Integração
+- [ ] Integrar conteúdo, animações e links.
+- [ ] Avaliar versão em inglês e currículo para download.
+- [ ] Revisar privacidade, responsividade e acessibilidade.
+
+## 3.5 — Publicação
+- [ ] Testar build e caminhos de assets nos três endereços.
+- [ ] Testar /old/ nos três endereços.
+- [ ] Validar versão de desenvolvimento antes de publicar.
+- [ ] Registrar changelog e procedimento de rollback.
+
+## Onde paramos
+Planejamento aprovado; ainda não iniciada a reformulação visual. Próximo passo: preservar a versão atual, inspecionar estrutura/build e implementar old/ antes de alterar a home.
+
+## Histórico
+- 11/12/2026: compatibilidade dos três endereços reportada pelo proprietário; direção visual híbrida aprovada; dez destaques selecionados; roadmap inicial criado.
+
+## Regra de continuidade
+Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositório. Ao finalizar, atualizar checkboxes, data, histórico, bloqueios e próximo passo. Não marcar tarefas como concluídas sem verificar o resultado.
