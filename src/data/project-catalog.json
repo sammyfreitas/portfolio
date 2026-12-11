@@ -238,7 +238,9 @@
     "site": null,
     "repo": null,
     "technologies": [],
-    "publicationApproval": "pending"
+    "publicationApproval": "pending",
+    "role": "Testes e validação funcional (QA)",
+    "roleConfirmed": true
   },
   {
     "id": "ignition-control",
@@ -253,7 +255,9 @@
     "site": null,
     "repo": null,
     "technologies": [],
-    "publicationApproval": "pending"
+    "publicationApproval": "pending",
+    "role": "Participação direta na integração",
+    "roleConfirmed": true
   },
   {
     "id": "timed-vehicle-control",
@@ -268,7 +272,9 @@
     "site": null,
     "repo": null,
     "technologies": [],
-    "publicationApproval": "pending"
+    "publicationApproval": "pending",
+    "role": "Participação direta na integração",
+    "roleConfirmed": true
   },
   {
     "id": "remote-firmware",
@@ -283,7 +289,9 @@
     "site": null,
     "repo": null,
     "technologies": [],
-    "publicationApproval": "pending"
+    "publicationApproval": "pending",
+    "role": "Participação direta na integração",
+    "roleConfirmed": true
   },
   {
     "id": "temperature-recovery",
@@ -298,6 +306,8 @@
     "site": null,
     "repo": null,
     "technologies": [],
-    "publicationApproval": "pending"
+    "publicationApproval": "pending",
+    "role": "Participação direta na integração",
+    "roleConfirmed": true
   }
 ]
