@@ -1,0 +1,36 @@
+name: Validate portfolio alpha
+on:
+  push:
+    branches: ['develop/v3']
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        host: [github, cloudflare]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          CF_PAGES: ${{ matrix.host == 'cloudflare' && '1' || '0' }}
+      - run: |
+          test -f dist/index.html
+          test -f dist/old/index.html
+          grep -q 'Voltar ao portfólio atual' dist/old/index.html
+          if [ "${{ matrix.host }}" = cloudflare ]; then
+            grep -q '/old/assets/' dist/old/index.html
+          else
+            grep -q '/portfolio/old/assets/' dist/old/index.html
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-${{ matrix.host }}
+          path: dist
