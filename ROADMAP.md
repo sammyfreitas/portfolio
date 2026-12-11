@@ -26,6 +26,15 @@ Atualização: 11/12/2026
 
 Demais projetos permanecem no catálogo completo, com filtros e estudos de caso. Usar dados fictícios em demonstrações de sistemas privados; não expor dados pessoais, credenciais ou informações de clientes.
 
+
+## Hardware, IoT e automação — ampliação aprovada
+- Criar seção de destaque própria, sem retirar os dez destaques de software já aprovados.
+- Smart Laundry (nome provisório): em construção; sensor de vibração na máquina de lavar, painel ESP32 e aviso Alexa de fim de lavagem. Validar algoritmo de detecção e integração.
+- PetGuard (nome provisório): sensor de porta aberta/fechada e aviso Alexa para verificar se os gatos saíram. Sensor magnético e ESP32 são opções técnicas a validar; não afirmar detecção de saída do animal.
+- Incluir PoteCerto, monitoramento de reservatório e automação de bomba, guarda-sol solar; confirmar status e documentação de cada projeto.
+- Apresentar diagramas, componentes, firmware, integração, fotos reais e demonstrações animadas; distinguir conceitos, protótipos e soluções validadas.
+- Posicionamento: engenharia de software aplicada a hardware, IoT e automação; não atribuir graduação ou habilitação profissional em engenharia de automação sem comprovação.
+
 ## 3.0 — Preservação e inventário
 - [x] Direção visual e seleção de destaques aprovadas.
 - [x] Roadmap inicial documentado.
