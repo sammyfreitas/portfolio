@@ -3,6 +3,7 @@
 Atualização: 11/12/2026
 
 ## Decisões aprovadas
+- Manter acesso permanente e discreto ao Portfólio Legado no canto inferior direito do rodapé, apontando para old/ com caminho compatível com ambos os hosts. Incluir retorno à versão atual na página legada, sem modificar o snapshot original.
 - Preservar a fotografia original de Anthony em destaque na apresentação principal; não substituir por avatar ou monograma. Integrar a foto à identidade tecnológica com elementos gráficos discretos. Manter AF como favicon e marca complementar.
 - Combinar Tecnologia e Identidade Profissional com Vitrine de Projetos.
 - Miniaturas animadas demonstrando funcionalidades reais, com alternativa estática e respeito a reduced motion.
@@ -33,6 +34,7 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - [ ] Validar títulos acadêmicos, certificados e datas.
 
 ## 3.1 — Identidade e estrutura
+- [ ] Implementar acesso ao Portfólio Legado no rodapé e retorno à versão atual; testar nos três endereços.
 - [ ] Criar layout responsivo, identidade profissional e vitrine, com temas claro/escuro.
 - [ ] Organizar home, catálogo, carreira, formação, pesquisa, impacto, GameLab e contato.
 - [ ] Revisar favicon, navegação, acessibilidade e desempenho.
