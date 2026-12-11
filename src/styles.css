@@ -146,3 +146,5 @@ body.panel-open{overflow:hidden}.detail-overlay{position:fixed;inset:0;z-index:1
 @media screen and (max-width:650px){.section,.resume-editorial{padding-inline:18px}.topbar{padding-inline:18px}.resume-editorial .section{padding-inline:0}}
 @media(prefers-reduced-motion:reduce){.bento-cv:before,.resume-banner:before{animation:none}}
 @media print{.resume-banner:before{display:none}}
+
+.case-demo{margin:24px 0;padding:clamp(16px,3vw,32px);border:1px solid var(--line);border-radius:18px;background:var(--paper)}.case-flow,.case-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}.case-node,.case-index a{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:12px;text-decoration:none}.case-node.lit{border-color:#22d3ee;box-shadow:0 0 18px #22d3ee33}.case-node{transition:box-shadow .3s,border-color .3s}.case-chart{width:100%;max-height:180px;margin-bottom:16px}.case-chart path{transition:stroke-dashoffset .6s}.case-index small{color:var(--muted)}.bento-case>img{max-width:100%;height:auto}@media(prefers-reduced-motion:reduce){.case-node,.case-chart path{transition:none}}
