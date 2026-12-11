@@ -37,6 +37,7 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 
 
 ## Laboratório do Pardal e experiência profissional
+- Participação confirmada pelo autor: ADAS/DSM exclusivamente como tester, sem atribuir desenvolvimento ou integração; demais soluções profissionais com atuação direta na integração. Destacar QA e integração como competências distintas.
 - Nome aprovado: Laboratório do Pardal, apelido pessoal do autor; reunir invenções pessoais, hardware, IoT e experimentos.
 - Criar seção separada de experiência profissional em telemática veicular na CarrierWeb, com participação em projetos, sem atribuir autoria exclusiva nem divulgar detalhes internos.
 - Incluir descrições públicas de alto nível: segurança ADAS/DSM com alertas multimodais e intervenção veicular segura; identificação do motorista e teste de alcoolemia para autorização de ignição; controle temporizado de bloqueio/desbloqueio; automação de atualização remota de firmware e configuração; recuperação remota de sensores de temperatura.
