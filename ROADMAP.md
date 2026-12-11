@@ -161,3 +161,13 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - Currículo: Railway e GitHub Pages, hard skills e soft skills, barras animadas com contagem derivada do catálogo inicial e rotas de competências com classificação múltipla. Pendentes: inventário completo, revisão das tags, inclusão de projetos QA com autoria/participação diferenciada, ícones adicionais e validação de build/deploy.
 
 - Layout amplo aprovado: largura máxima 1800px, margens fluidas, espaçamento vertical reduzido, aplicado ao portfólio Alpha. Card Teclabs com prévia incorporada e fundo degradê; currículo com circuitos animados e reduced motion. Validar incorporação do site, responsividade e deploy; substituir por captura real se iframe bloqueado. Legado preservado.
+
+
+## Estudos de caso e demonstrações interativas — 11/12/2026
+- [ ] Substituir páginas de projeto vazias por estudos de caso: contexto, problema, solução, participação, tecnologias, resultados verificáveis, galeria, acesso e evolução.
+- [ ] Teclabs Logística: prints reais de rota e frete, link https://teclabs-log.pages.dev/ e demonstração animada de percurso; distinguir simulação ilustrativa de cálculo real.
+- [ ] Laboratórios Virtuais: catálogo individual de boot/BIOS/UEFI, Windows 10/11, Linux, redes, hardware e segurança digital Mundo SENAI.
+- [ ] Bella Massas: galeria interna com dados fictícios, acesso demo e credenciais exclusivamente públicas de demonstração; distinguir implantação real da demo.
+- [ ] Criar animações funcionais específicas para cada projeto: rotas, fluxos de pedidos, pacotes de rede, sensores, buscas, gráficos e jogos; preferir SVG/CSS ou vídeos WebM/MP4 de capturas reais, com controles e alternativa estática.
+- [ ] Manter home compacta e ampla, carregar mídias sob demanda, respeitar prefers-reduced-motion e não iniciar áudio automaticamente.
+- [ ] Aplicar o padrão a todo catálogo, incluindo projetos profissionais com descrições públicas autorizadas e sem dados internos.
