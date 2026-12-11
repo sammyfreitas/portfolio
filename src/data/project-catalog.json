@@ -309,5 +309,28 @@
     "publicationApproval": "pending",
     "role": "Participação direta na integração",
     "roleConfirmed": true
+  },
+  {
+    "id": "fleetdesk-qa",
+    "name": "FleetDesk — Quality Assurance",
+    "description": "Experiência profissional em testes e qualidade de software.",
+    "category": "Experiência profissional — QA",
+    "organization": "FleetDesk",
+    "role": "Tester / QA",
+    "roleConfirmed": true,
+    "site": "https://www.fleetdesk.com.br/",
+    "repo": null,
+    "featured": false,
+    "restricted": true,
+    "verification": "pending",
+    "status": null,
+    "technologies": [],
+    "qaCareerSkills": [
+      "Selenium",
+      "Robot Framework",
+      "TDD",
+      "Testes automatizados"
+    ],
+    "publicationApproval": "pending"
   }
 ]
