@@ -3,7 +3,7 @@
     "id": "teclabs-log",
     "name": "Teclabs Logística",
     "category": "Engenharia de software",
-    "site": null,
+    "site": "https://teclabs-log.pages.dev/",
     "repo": "https://github.com/teclabsinfo/teclabs-log",
     "description": "Roteirização, cubagem, frete e armazenagem",
     "animation": "route",
