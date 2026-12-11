@@ -135,3 +135,7 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 ## Revisão das formações
 - [x] Individualizar Administração, Jornalismo, Ciência da Computação e pós-graduações UniCesumar; explicitar modalidades e previsões dos três programas em andamento.
 - [ ] Confirmar conclusão e datas das três formações anteriores, completar inventário e validar renderização.
+
+## Currículo — compactação visual
+- [x] Reduzir cabeçalho e espaçamentos, ampliar área útil para 1320px e manter filtros em linha única com rolagem horizontal em telas estreitas.
+- [ ] Validar deploy da branch e conferir layout desktop/mobile e impressão.
