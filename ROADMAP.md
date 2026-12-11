@@ -157,3 +157,5 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [ ] Consolidar voluntariado, menções honrosas, palestras e reconhecimento literário com fontes e datas; validar deploy.
 
 - Currículo: reordenadas experiências atuais (Comitê, Docência, CarrierWeb, FleetDesk), incluídos ícones de empresas e registro de jurado Maracannes 2026. Pendentes validação visual, logotipos oficiais e deploy.
+
+- Currículo: Railway e GitHub Pages, hard skills e soft skills, barras animadas com contagem derivada do catálogo inicial e rotas de competências com classificação múltipla. Pendentes: inventário completo, revisão das tags, inclusão de projetos QA com autoria/participação diferenciada, ícones adicionais e validação de build/deploy.
