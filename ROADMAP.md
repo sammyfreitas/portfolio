@@ -90,7 +90,15 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - [ ] Confirmar nomenclatura da nova versão: package.json atual indica 4.7.0; proposta 5.0, ainda não aplicada.
 
 ## Onde paramos
-Planejamento aprovado; ainda não iniciada a reformulação visual. Branches de preservação e desenvolvimento criadas. Próximo passo: testar build legado, validar catálogo e então implementar a nova home. Código de preparação está somente em develop/v3.
+Alpha visual implementada em develop/v3: fotografia original, paleta tecnológica, vitrine inicial conceitual animada, Laboratório do Pardal, links Teclabs Info e rodapé legado. Script de build legado inclui retorno à home. CI de validação criado para os dois caminhos de hospedagem; resultado ainda pendente. Próximo passo: verificar CI, corrigir falhas, revisar visual e disponibilizar preview. Main mantém a interface anterior.
+
+## Implementação Alpha — 11/12/2026
+- [x] Implementar primeira identidade visual e vitrine inicial em develop/v3.
+- [x] Implementar seção Laboratório do Pardal e links Teclabs Info.
+- [x] Implementar links de ida e retorno do legado no código.
+- [x] Criar workflow de validação de build para GitHub e Cloudflare.
+- [ ] Confirmar resultado do CI, revisar visual e publicar preview.
+- [ ] Substituir animações conceituais por demonstrações específicas e revisar conteúdo profissional antes da publicação.
 
 ## Histórico
 - 11/12/2026: compatibilidade dos três endereços reportada pelo proprietário; direção visual híbrida aprovada; dez destaques selecionados; roadmap inicial criado.
