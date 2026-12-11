@@ -21,7 +21,7 @@
     "category": "EdTech",
     "site": "https://sammyfreitas.github.io/Laboratorio_Virtual/",
     "repo": "https://github.com/sammyfreitas/Laboratorio_Virtual",
-    "description": "Simulações de sistemas operacionais e infraestrutura",
+    "description": "Coleção de simuladores educacionais independentes",
     "animation": "lab",
     "restricted": false,
     "featured": true,
@@ -332,5 +332,92 @@
       "Testes automatizados"
     ],
     "publicationApproval": "pending"
+  },
+  {
+    "id": "lab-hardware",
+    "name": "Laboratório Virtual de Hardware",
+    "description": "Componentes, montagem e manutenção de computadores.",
+    "site": null,
+    "repo": "https://github.com/sammyfreitas/Laboratorio-Hardware",
+    "category": "EdTech",
+    "featured": false,
+    "restricted": false,
+    "technologies": [],
+    "verification": "pending"
+  },
+  {
+    "id": "lab-boot",
+    "name": "Laboratório Virtual — Boot e instalação",
+    "description": "Rufus, BIOS, UEFI e preparação de mídia de instalação.",
+    "site": "https://sammyfreitas.github.io/Laboratorio_Virtual/",
+    "repo": "https://github.com/sammyfreitas/Laboratorio_Virtual",
+    "category": "EdTech",
+    "featured": false,
+    "restricted": false,
+    "technologies": [],
+    "verification": "pending"
+  },
+  {
+    "id": "lab-windows",
+    "name": "Laboratório Windows",
+    "description": "Ferramentas e configurações do sistema operacional.",
+    "site": "https://sammyfreitas.github.io/Laboratorio-Windows/",
+    "repo": null,
+    "category": "EdTech",
+    "featured": false,
+    "restricted": false,
+    "technologies": [],
+    "verification": "pending"
+  },
+  {
+    "id": "lab-hardware-mobile",
+    "name": "Laboratório de Hardware Mobile",
+    "description": "Aplicativo educacional em React Native e TypeScript.",
+    "site": null,
+    "repo": "https://github.com/sammyfreitas/Laboratorio-Hardware-mobile",
+    "category": "EdTech",
+    "featured": false,
+    "restricted": false,
+    "technologies": [
+      "React Native",
+      "TypeScript"
+    ],
+    "verification": "pending"
+  },
+  {
+    "id": "lab-oficina",
+    "name": "Simulador de Oficina",
+    "description": "Simulador educacional de oficina.",
+    "site": null,
+    "repo": "https://github.com/teclabsinfo/simulador-oficina",
+    "category": "EdTech",
+    "featured": false,
+    "restricted": false,
+    "technologies": [],
+    "verification": "pending"
+  },
+  {
+    "id": "lab-redes",
+    "name": "Laboratório de Redes",
+    "description": "Experimentação didática de redes de computadores.",
+    "site": null,
+    "repo": null,
+    "category": "EdTech",
+    "featured": false,
+    "restricted": false,
+    "technologies": [],
+    "verification": "pending"
+  },
+  {
+    "id": "lab-seguranca",
+    "name": "Laboratório de Segurança Digital — Mundo SENAI",
+    "description": "Senhas, exposição de credenciais e fake news.",
+    "site": null,
+    "repo": null,
+    "category": "EdTech",
+    "featured": false,
+    "restricted": false,
+    "technologies": [],
+    "verification": "pending"
   }
 ]
