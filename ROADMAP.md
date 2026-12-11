@@ -37,6 +37,7 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 
 
 ## Laboratório do Pardal e experiência profissional
+- Incluir experiência profissional como tester QA no FleetDesk (https://www.fleetdesk.com.br/). Destacar Selenium, Robot Framework, TDD e testes automatizados como competências aplicadas na trajetória profissional de QA; confirmar datas, vínculo e distribuição das ferramentas por projeto. TDD é prática de desenvolvimento orientado a testes, não ferramenta. Criar área de Engenharia de Qualidade de Software.
 - Participação confirmada pelo autor: ADAS/DSM exclusivamente como tester, sem atribuir desenvolvimento ou integração; demais soluções profissionais com atuação direta na integração. Destacar QA e integração como competências distintas.
 - Nome aprovado: Laboratório do Pardal, apelido pessoal do autor; reunir invenções pessoais, hardware, IoT e experimentos.
 - Criar seção separada de experiência profissional em telemática veicular na CarrierWeb, com participação em projetos, sem atribuir autoria exclusiva nem divulgar detalhes internos.
