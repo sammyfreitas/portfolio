@@ -1,0 +1,128 @@
+{
+  "teclabs-log": [
+    "Ensinar operações logísticas sem depender de uma operação física.",
+    "Laboratório didático com roteirização, frete, cubagem, armazenagem e reposição.",
+    "Comparar cenários e visualizar decisões de transporte.",
+    "Protótipo didático v3.2"
+  ],
+  "labs": [
+    "Praticar infraestrutura sem alterar computadores reais.",
+    "Coleção de simuladores: boot, Rufus, BIOS, UEFI, Windows 10/11, Linux, redes, hardware e segurança digital (Mundo SENAI: senhas, exposição de credenciais e fake news).",
+    "Experimentação segura em sala de aula.",
+    "Coleção em evolução"
+  ],
+  "bella": [
+    "Organizar pedidos e entregas de uma pequena operação de alimentação.",
+    "Sistema de gestão de pedidos, cardápio e pagamentos.",
+    "Centralizar o acompanhamento operacional.",
+    "Sistema original em implantação; demo a validar"
+  ],
+  "afroeduca": [
+    "Apoiar professores no ensino de história e cultura afro-brasileira.",
+    "Recursos educacionais e adaptação de conteúdos com IA e revisão docente.",
+    "Facilitar acesso a materiais contextualizados.",
+    "Projeto educacional"
+  ],
+  "potecerto": [
+    "Acompanhar as condições de conservação de alimentos refrigerados.",
+    "Protótipo IoT com ESP32, sensor de temperatura e display de estados.",
+    "Identificar variações de temperatura e apoiar decisões de conservação; validação experimental pendente.",
+    "Protótipo em desenvolvimento"
+  ],
+  "jarvis": [
+    "Reduzir a fragmentação de tarefas e informações pessoais.",
+    "Ecossistema de agentes e automações conectadas.",
+    "Centralizar rotinas e informações autorizadas.",
+    "Em desenvolvimento"
+  ],
+  "qdb": [
+    "Informações condominiais dispersas em conversas e comunicados.",
+    "Portal de serviços, avisos e ocorrências.",
+    "Facilitar a consulta comunitária sem expor dados privados.",
+    "Acesso restrito"
+  ],
+  "movieia": [
+    "Dificuldade de escolher filmes e séries.",
+    "Busca em linguagem natural e filtros de catálogo.",
+    "Apoiar a descoberta de títulos.",
+    "Aplicação web"
+  ],
+  "deezer": [
+    "Encontrar artistas e músicas em uma interface integrada.",
+    "Busca de catálogo e reprodução de prévias via API.",
+    "Explorar integração de serviços musicais.",
+    "Aplicação web"
+  ],
+  "criptofind": [
+    "Informações sobre criptoativos difíceis de interpretar.",
+    "Consulta e visualização de indicadores e simulações.",
+    "Facilitar leitura de dados, sem recomendação financeira.",
+    "Aplicação web"
+  ],
+  "vitrine": [
+    "Projetos de alunos perdem visibilidade após o curso.",
+    "Plataforma de portfólios e autoria estudantil.",
+    "Apoiar visibilidade e empregabilidade.",
+    "Projeto educacional"
+  ],
+  "smart-laundry": [
+    "Não perceber quando a lavagem termina.",
+    "Sensor de vibração, ESP32 e aviso por Alexa.",
+    "Notificar o fim do ciclo; distinguir pausas de término.",
+    "Em construção"
+  ],
+  "petguard": [
+    "Gatos podem sair quando a porta é aberta.",
+    "Sensor de porta e alerta Alexa para verificar os gatos.",
+    "Avisar sobre abertura, sem afirmar detectar animais.",
+    "Projeto proposto"
+  ],
+  "smart-water": [
+    "Acompanhar nível de água.",
+    "Monitoramento e automação de bomba.",
+    "Apoiar controle de abastecimento.",
+    "Estágio a confirmar"
+  ],
+  "solar-beach": [
+    "Carregar dispositivos em ambientes externos.",
+    "Conceito de guarda-sol com painel solar flexível.",
+    "Explorar aproveitamento de energia solar.",
+    "Conceito"
+  ],
+  "adas-dsm": [
+    "Segurança do motorista.",
+    "Validação de solução integrada ADAS/DSM.",
+    "Participação como tester QA, não autoria da solução.",
+    "Experiência profissional"
+  ],
+  "ignition-control": [
+    "Autorização de partida.",
+    "Integração de identificação e alcoolemia.",
+    "Participação direta na integração.",
+    "Experiência profissional"
+  ],
+  "timed-vehicle-control": [
+    "Controle operacional veicular.",
+    "Integração de regras temporais.",
+    "Participação direta na integração.",
+    "Experiência profissional"
+  ],
+  "remote-firmware": [
+    "Manutenção de equipamentos distribuídos.",
+    "Automação de atualização e configuração remota.",
+    "Participação direta na integração.",
+    "Experiência profissional"
+  ],
+  "temperature-recovery": [
+    "Sensores com falhas operacionais.",
+    "Recuperação remota de sensores.",
+    "Participação direta na integração.",
+    "Experiência profissional"
+  ],
+  "fleetdesk-qa": [
+    "Qualidade de entregas de software.",
+    "Testes automatizados com Selenium, Robot Framework e práticas TDD.",
+    "Atuação como tester QA.",
+    "Experiência profissional"
+  ]
+}
