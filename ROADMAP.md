@@ -139,3 +139,10 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 ## Currículo — compactação visual
 - [x] Reduzir cabeçalho e espaçamentos, ampliar área útil para 1320px e manter filtros em linha única com rolagem horizontal em telas estreitas.
 - [ ] Validar deploy da branch e conferir layout desktop/mobile e impressão.
+
+## Currículo infográfico
+- [x] Restaurar experiência e formação lado a lado em linhas do tempo; ocultar grupos acadêmicos vazios após filtros.
+- [x] Inserir indicadores globais existentes e candidatura LED 2027, sem apresentar como prêmio recebido.
+- [ ] Inventariar projetos por categoria, implementar contadores animados e barras com dados reais.
+- [ ] Recuperar menções honrosas, premiações, certificados e cursos; validar dados e autorização de divulgação.
+- [ ] Validar build, deploy, filtros e impressão.
