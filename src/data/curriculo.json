@@ -101,9 +101,9 @@
   ],
   "formacoes": [
     {
-      "titulo": "Mestrado em Informática e Gestão do Conhecimento",
+      "titulo": "Mestrado — Informática e Gestão do Conhecimento",
       "periodo": "2026–2028",
-      "descricao": "UNINOVE · LP2 — Sistemas Inteligentes",
+      "descricao": "UNINOVE · Linha de pesquisa: LP2 — Sistemas Inteligentes",
       "grupo": "tecnologia",
       "status": "Em andamento",
       "categorias": [
@@ -113,18 +113,18 @@
       ]
     },
     {
-      "titulo": "MBA em Telecomunicações, Redes, Sistemas de Informação e IoT",
+      "titulo": "MBA — Telecomunicações, Redes, Sistemas de Informação e IoT",
       "periodo": "2026–2027",
       "descricao": "Faculeste · 700h · TCC previsto para janeiro; conclusão prevista fevereiro de 2027.",
       "grupo": "tecnologia",
-      "status": "Em andamento",
+      "status": "Em andamento · previsão fev/2027",
       "categorias": [
         "tecnologia",
         "engenharia"
       ]
     },
     {
-      "titulo": "Engenharia de Software",
+      "titulo": "Bacharelado — Engenharia de Software",
       "periodo": "2026",
       "descricao": "Unifatecie · atividades acadêmicas finalizadas; fechamento previsto em 21/12/2026.",
       "grupo": "tecnologia",
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "titulo": "Especialização em Ciência de Dados",
+      "titulo": "Pós-graduação — Ciência de Dados",
       "periodo": "2026",
       "descricao": "UniCesumar",
       "grupo": "tecnologia",
@@ -146,7 +146,7 @@
       ]
     },
     {
-      "titulo": "Especialização em Docência do Ensino Superior",
+      "titulo": "Pós-graduação — Docência do Ensino Superior",
       "periodo": "2026",
       "descricao": "UniCesumar",
       "grupo": "educacao",
@@ -157,34 +157,56 @@
     },
     {
       "periodo": "2025 — 2027",
-      "titulo": "Jogos Digitais",
-      "descricao": "Tecnólogo em andamento na Unifatecie.",
+      "titulo": "Graduação tecnológica — Jogos Digitais",
+      "descricao": "Unifatecie",
       "categorias": [
         "tecnologia",
         "comunicacao"
       ],
-      "grupo": "tecnologia"
+      "grupo": "tecnologia",
+      "status": "Em andamento · previsão dez/2027"
     },
     {
       "periodo": "2025",
-      "titulo": "Análise e Desenvolvimento de Sistemas",
+      "titulo": "Graduação tecnológica — Análise e Desenvolvimento de Sistemas",
       "descricao": "Tecnólogo concluído na Estácio.",
       "categorias": [
         "tecnologia",
         "engenharia"
       ],
-      "grupo": "tecnologia"
+      "grupo": "tecnologia",
+      "status": "Concluída"
     },
     {
-      "periodo": "Formação anterior",
-      "titulo": "Administração, Jornalismo e Ciência da Computação",
-      "descricao": "Formações que sustentam uma trajetória multidisciplinar.",
+      "titulo": "Bacharelado — Administração",
+      "descricao": "Estácio",
+      "grupo": "administracao",
       "categorias": [
-        "administracao",
-        "comunicacao",
-        "tecnologia"
+        "administracao"
       ],
-      "grupo": "administracao"
+      "periodo": "Formação anterior",
+      "status": "Situação acadêmica a confirmar"
+    },
+    {
+      "titulo": "Bacharelado — Jornalismo",
+      "descricao": "Universidade Veiga de Almeida (UVA)",
+      "grupo": "administracao",
+      "categorias": [
+        "comunicacao"
+      ],
+      "periodo": "Formação anterior",
+      "status": "Situação acadêmica a confirmar"
+    },
+    {
+      "titulo": "Bacharelado — Ciência da Computação",
+      "descricao": "Universidade Veiga de Almeida (UVA)",
+      "grupo": "tecnologia",
+      "categorias": [
+        "tecnologia",
+        "engenharia"
+      ],
+      "periodo": "Formação anterior",
+      "status": "Situação acadêmica a confirmar"
     }
   ],
   "links": {
