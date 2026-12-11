@@ -131,3 +131,7 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [x] Remover linha do tempo duplicada da home e redirecionar trajetória ao currículo independente.
 - [x] Compactar chamada do currículo com links externos.
 - [ ] Validar navegação e preservar histórico completo na página curricular; revisar demais seções longas.
+
+## Revisão das formações
+- [x] Individualizar Administração, Jornalismo, Ciência da Computação e pós-graduações UniCesumar; explicitar modalidades e previsões dos três programas em andamento.
+- [ ] Confirmar conclusão e datas das três formações anteriores, completar inventário e validar renderização.
