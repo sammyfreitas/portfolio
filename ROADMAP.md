@@ -196,3 +196,7 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [x] Índice navegável dos 21 cases e 14 fluxos conceituais acionados pelo visitante; gráficos ilustrativos em PoteCerto, Smart Laundry e CriptoFind.
 - [ ] Confirmar CI da nova revisão e deploy Cloudflare; validar cada rota no navegador.
 - [ ] Recuperar capturas reais, imagens conceituais originais, demo Bella e links dos laboratórios; ampliar inventário. Refinamento visual individual após validação funcional.
+
+### Laboratórios independentes
+- [x] Criar sete fichas individuais e seção própria, com Hardware em destaque.
+- [ ] Confirmar URLs de execução, versões, capturas e funcionalidades de cada laboratório; ampliar inventário.
