@@ -146,3 +146,7 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 - [ ] Inventariar projetos por categoria, implementar contadores animados e barras com dados reais.
 - [ ] Recuperar menções honrosas, premiações, certificados e cursos; validar dados e autorização de divulgação.
 - [ ] Validar build, deploy, filtros e impressão.
+
+## Competências técnicas
+- [x] Inserir Tech Stack por especialidade no currículo.
+- [ ] Validar competências, incluir logotipos e integrar filtros por área; testar deploy.
