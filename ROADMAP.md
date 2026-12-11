@@ -26,7 +26,7 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 ## 3.0 — Preservação e inventário
 - [x] Direção visual e seleção de destaques aprovadas.
 - [x] Roadmap inicial documentado.
-- [ ] Confirmar snapshot da versão atual e criar branch de desenvolvimento.
+- [x] Criar branch de preservação `archive/pre-v3` e branch de desenvolvimento `develop/v3`.
 - [ ] Criar pasta old/ navegável, preservando código, assets e comportamento; ajustar caminhos e build sem alterar a versão original arquivada.
 - [ ] Inventariar repositórios, projetos, links, tecnologias, status e autoria.
 - [ ] Validar títulos acadêmicos, certificados e datas.
@@ -61,10 +61,12 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - [ ] Registrar changelog e procedimento de rollback.
 
 ## Onde paramos
-Planejamento aprovado; ainda não iniciada a reformulação visual. Próximo passo: preservar a versão atual, inspecionar estrutura/build e implementar old/ antes de alterar a home.
+Planejamento aprovado; ainda não iniciada a reformulação visual. Branches de preservação e desenvolvimento criadas. Próximo passo: inspecionar estrutura/build e implementar old/ antes de alterar a home.
 
 ## Histórico
 - 11/12/2026: compatibilidade dos três endereços reportada pelo proprietário; direção visual híbrida aprovada; dez destaques selecionados; roadmap inicial criado.
+
+- 11/12/2026: branches `archive/pre-v3` e `develop/v3` criadas; nenhuma alteração visual em produção.
 
 ## Regra de continuidade
 Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositório. Ao finalizar, atualizar checkboxes, data, histórico, bloqueios e próximo passo. Não marcar tarefas como concluídas sem verificar o resultado.
