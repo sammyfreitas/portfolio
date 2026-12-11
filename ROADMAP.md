@@ -150,3 +150,8 @@ Ao iniciar uma sessão, ler este arquivo e conferir o estado real do repositóri
 ## Competências técnicas
 - [x] Inserir Tech Stack por especialidade no currículo.
 - [ ] Validar competências, incluir logotipos e integrar filtros por área; testar deploy.
+
+## Realizações e impacto social
+- [x] Recuperar cinco registros de prêmios e títulos do Lattes exportado em 07/10/2026 e incluir no currículo, distinguindo bolsas, reconhecimento, mentoria e banca.
+- [x] Incluir candidaturas LED de Vitrine de Projetos e AfroEduca, conforme README anterior.
+- [ ] Consolidar voluntariado, menções honrosas, palestras e reconhecimento literário com fontes e datas; validar deploy.
