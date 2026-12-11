@@ -35,6 +35,13 @@ Demais projetos permanecem no catálogo completo, com filtros e estudos de caso.
 - Apresentar diagramas, componentes, firmware, integração, fotos reais e demonstrações animadas; distinguir conceitos, protótipos e soluções validadas.
 - Posicionamento: engenharia de software aplicada a hardware, IoT e automação; não atribuir graduação ou habilitação profissional em engenharia de automação sem comprovação.
 
+
+## Laboratório do Pardal e experiência profissional
+- Nome aprovado: Laboratório do Pardal, apelido pessoal do autor; reunir invenções pessoais, hardware, IoT e experimentos.
+- Criar seção separada de experiência profissional em telemática veicular na CarrierWeb, com participação em projetos, sem atribuir autoria exclusiva nem divulgar detalhes internos.
+- Incluir descrições públicas de alto nível: segurança ADAS/DSM com alertas multimodais e intervenção veicular segura; identificação do motorista e teste de alcoolemia para autorização de ignição; controle temporizado de bloqueio/desbloqueio; automação de atualização remota de firmware e configuração; recuperação remota de sensores de temperatura.
+- Não publicar código, comandos, parâmetros, diagramas internos, dados de clientes, equipamentos identificáveis ou mecanismos de bloqueio. Validar autorização de divulgação, autoria, estágio e segurança antes de publicar. Não alegar resultados quantitativos ou implantação sem comprovação.
+
 ## 3.0 — Preservação e inventário
 - [x] Direção visual e seleção de destaques aprovadas.
 - [x] Roadmap inicial documentado.
