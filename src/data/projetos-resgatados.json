@@ -1,0 +1,307 @@
+[
+  {
+    "name": "RevendaShow A+B",
+    "repoUrl": "https://github.com/sammyfreitas/revendaShowAB",
+    "site": "https://sammyfreitas.github.io/revendaShowAB/",
+    "area": "Catálogo e pedidos · Front-end",
+    "text": "Catálogo de chocolates com carrinho, estoque local, registro de vendas e pedidos enviados por WhatsApp.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "categories": [
+      0,
+      10
+    ],
+    "origin": "autoral",
+    "status": "publicado",
+    "image": "https://raw.githubusercontent.com/sammyfreitas/revendaShowAB/main/insta/inicial.png",
+    "imageKind": "asset"
+  },
+  {
+    "name": "Restaurante do Arthur",
+    "repoUrl": "https://github.com/sammyfreitas/restauranteArthur",
+    "area": "Sistema de restaurante · Full Stack",
+    "text": "Interface de gestão para restaurante com módulos de clientes, garçons, mesas e pedidos; README menciona backend em Spring Boot.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Java",
+      "Spring"
+    ],
+    "categories": [
+      0,
+      1
+    ],
+    "status": "em desenvolvimento"
+  },
+  {
+    "name": "MyPilas",
+    "repoUrl": "https://github.com/sammyfreitas/mypilas",
+    "site": "https://mypilas.pages.dev/",
+    "area": "Finanças · Aplicação web",
+    "text": "Aplicação de organização financeira com planos para autônomos, micro e pequenas empresas.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Cloudflare Pages"
+    ],
+    "categories": [
+      0,
+      2,
+      10
+    ],
+    "status": "publicado"
+  },
+  {
+    "name": "Jornada Python Impressionador",
+    "repoUrl": "https://github.com/sammyfreitas/jornadapython",
+    "site": "https://sammyfreitas.github.io/jornadapython/",
+    "area": "Educação · Hub de estudos",
+    "text": "Hub com quatro aulas, materiais, linha do tempo e projetos desenvolvidos na Jornada Python.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "categories": [
+      0,
+      6
+    ],
+    "status": "publicado"
+  },
+  {
+    "name": "Detetive Digital — Segurança Digital",
+    "repoUrl": "https://github.com/sammyfreitas/seguranca-digital",
+    "site": "https://sammyfreitas.github.io/seguranca-digital/",
+    "area": "Educação · Segurança digital",
+    "text": "Laboratório para reconhecer phishing, malware, golpes, vazamentos e riscos digitais com investigação prática.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "categories": [
+      0,
+      6
+    ],
+    "status": "publicado"
+  },
+  {
+    "name": "Consulta de Placas — CarrierWeb",
+    "repoUrl": "https://github.com/sammyfreitas/cw_placa",
+    "site": "https://sammyfreitas.github.io/cw_placa/",
+    "area": "Integrações · Projeto profissional",
+    "text": "Valida placas brasileiras e direciona a serviços oficiais. Consulta automatizada por API ainda pendente.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "categories": [
+      0,
+      1
+    ],
+    "status": "integração pendente"
+  },
+  {
+    "name": "ManunteCare — Projeto orientado",
+    "repoUrl": "https://github.com/sammyfreitas/manuntecare",
+    "site": "https://sammyfreitas.github.io/manuntecare/",
+    "area": "Docência · Projeto orientado",
+    "text": "Sistema acadêmico de ordens de serviço desenvolvido por aluna; orientação docente e base front-end fornecida por Anthony.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Java",
+      "Spring",
+      "MySQL"
+    ],
+    "categories": [
+      0,
+      1,
+      6
+    ],
+    "origin": "orientação acadêmica",
+    "status": "em desenvolvimento"
+  },
+  {
+    "name": "ViraTexto — Totem Acessível",
+    "repoUrl": "https://github.com/sammyfreitas/totemAcessibilidade",
+    "site": "https://sammyfreitas.github.io/totemAcessibilidade/",
+    "area": "Acessibilidade · Prototipagem",
+    "text": "Protótipo de totem de comunicação acessível com painel e acesso pelo celular.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "categories": [
+      0,
+      10,
+      11
+    ],
+    "status": "protótipo"
+  },
+  {
+    "name": "Fluxo Humano",
+    "repoUrl": "https://github.com/sammyfreitas/fluxo-humano",
+    "site": "https://sammyfreitas.github.io/fluxo-humano/",
+    "area": "Acessibilidade · Comunicação",
+    "text": "Proposta de comunicação mais acessível entre equipes e colaboradores em empresas.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "categories": [
+      0,
+      10,
+      11
+    ],
+    "status": "conceito"
+  },
+  {
+    "name": "Análise de Dados de Crédito",
+    "repoUrl": "https://github.com/sammyfreitas/analiseDadosCredito",
+    "area": "Dados · Pesquisa e dashboards",
+    "text": "Exploração de dados de crédito, análise de categorias e indicadores com Python e visualizações.",
+    "tags": [
+      "Python",
+      "Pandas",
+      "Flask",
+      "MySQL"
+    ],
+    "categories": [
+      2
+    ],
+    "status": "repositório",
+    "image": "https://raw.githubusercontent.com/sammyfreitas/analiseDadosCredito/main/img/dashboard_overview.png",
+    "imageKind": "asset"
+  },
+  {
+    "name": "Teclabs Logística",
+    "repoUrl": "https://github.com/teclabsinfo/teclabs-log",
+    "area": "Logística · Simuladores",
+    "text": "Ferramentas de roteirização, cubagem, armazenagem, frete, reposição e prazo.",
+    "tags": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Cloudflare Pages"
+    ],
+    "categories": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "status": "em desenvolvimento"
+  },
+  {
+    "name": "DocFlow OCR",
+    "repoUrl": "https://github.com/teclabsinfo/DocFlow",
+    "site": "https://docflow-43r.pages.dev/dist/",
+    "area": "Documentos · Educação",
+    "text": "Projeto de processamento e organização de documentos com interface demonstrativa e proposta de OCR.",
+    "tags": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "categories": [
+      0,
+      6
+    ],
+    "status": "protótipo"
+  },
+  {
+    "name": "IA Educacional",
+    "repoUrl": "https://github.com/sammyfreitas/IA_educacional",
+    "area": "IA · Educação",
+    "text": "Repositório de estudos e aplicações de inteligência artificial voltadas à educação.",
+    "categories": [
+      5,
+      6
+    ],
+    "status": "a documentar"
+  },
+  {
+    "name": "Encantos Rio",
+    "repoUrl": "https://github.com/sammyfreitas/encantosrio",
+    "area": "Site institucional · Front-end",
+    "text": "Projeto web Encantos Rio; funcionalidades e publicação em conferência.",
+    "categories": [
+      0,
+      10
+    ],
+    "status": "a documentar"
+  },
+  {
+    "name": "Cafeteria Fernanda",
+    "repoUrl": "https://github.com/sammyfreitas/Cafeteria_Fernanda",
+    "area": "Site comercial · Front-end",
+    "text": "Projeto web de cafeteria; funcionalidades e publicação em conferência.",
+    "categories": [
+      0
+    ],
+    "status": "a documentar"
+  },
+  {
+    "name": "Kit Festa",
+    "repoUrl": "https://github.com/sammyfreitas/KitFesta",
+    "area": "Comércio · Front-end",
+    "text": "Projeto web Kit Festa; funcionalidades e publicação em conferência.",
+    "categories": [
+      0
+    ],
+    "status": "a documentar"
+  },
+  {
+    "name": "GDecor",
+    "repoUrl": "https://github.com/sammyfreitas/gdecor",
+    "area": "Site comercial · Front-end",
+    "text": "Projeto de site GDecor; conteúdo em revisão.",
+    "categories": [
+      0,
+      10
+    ],
+    "status": "a documentar"
+  },
+  {
+    "name": "Tabacaria Havana",
+    "repoUrl": "https://github.com/sammyfreitas/tabacaria-havana",
+    "area": "Site comercial · Front-end",
+    "text": "Projeto web de tabacaria; conteúdo em revisão.",
+    "categories": [
+      0
+    ],
+    "status": "a documentar"
+  },
+  {
+    "name": "Ser Cidadão",
+    "repoUrl": "https://github.com/sammyfreitas/sercidadao",
+    "area": "Educação e cidadania · Web",
+    "text": "Projeto web Ser Cidadão; documentação em revisão.",
+    "categories": [
+      0,
+      6
+    ],
+    "status": "a documentar"
+  },
+  {
+    "name": "Oficina Segurança Digital",
+    "repoUrl": "https://github.com/sammyfreitas/oficina-seg-digital",
+    "area": "Educação · Segurança",
+    "text": "Oficina e material educativo sobre segurança digital.",
+    "categories": [
+      0,
+      6
+    ],
+    "status": "a documentar"
+  }
+]
