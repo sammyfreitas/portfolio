@@ -1,0 +1,780 @@
+{
+  "updated_at": "2026-12-15",
+  "policy": "Preservar capturas reais; usar artes originais das fontes quando disponíveis; demais cards usam ilustrações temporárias SVG, identificadas explicitamente. Nunca apresentar ilustração como screenshot.",
+  "catalog_count": 96,
+  "counts": {
+    "imagens_existentes": 15,
+    "imagens_de_repositorios": 4,
+    "ilustracoes_temporarias": 77
+  },
+  "entries": [
+    {
+      "name": "Caverna do Dragão",
+      "image": "illustracoes/caverna-do-dragao.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/GameLabTeclabs/caverna-do-dragao",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Batalha de Pokémon",
+      "image": "https://raw.githubusercontent.com/sammyfreitas/batalhapokemon/main/imagens/grid_batalha.png",
+      "kind": "imagem_do_repositorio",
+      "source": "batalhapokemon",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Dados Viciados — RPG",
+      "image": "https://raw.githubusercontent.com/sammyfreitas/dados-viciados/main/imagens/banner.png",
+      "kind": "imagem_do_repositorio",
+      "source": "dados-viciados",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Pokédex GameLab",
+      "image": "illustracoes/pokedex-gamelab.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/GameLabTeclabs/pokedex",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Snake",
+      "image": "illustracoes/snake.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_SnakeGame",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Air Hockey",
+      "image": "illustracoes/air-hockey.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "airhockey-gamelab",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Pool Ultimate",
+      "image": "illustracoes/pool-ultimate.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "poolUltimate-GameLab",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Genius",
+      "image": "illustracoes/genius.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_Genius",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Space Shooter",
+      "image": "illustracoes/space-shooter.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_game-space-shooter",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Jogo da Memória",
+      "image": "illustracoes/jogo-da-memoria.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Mario",
+      "image": "illustracoes/mario.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_GameMario",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Dino",
+      "image": "illustracoes/dino.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_Dino",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Corrida",
+      "image": "illustracoes/corrida.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "racing",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Jogo da Velha — repaginado",
+      "image": "illustracoes/jogo-da-velha-repaginado.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "NotaPlay",
+      "image": "illustracoes/notaplay.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "Notaplay",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Jogo da Velha — versão inicial",
+      "image": "illustracoes/jogo-da-velha-versao-inicial.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_JogoDaVelha",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Toupeira",
+      "image": "illustracoes/toupeira.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_toupeira",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Pong",
+      "image": "illustracoes/pong.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_pong",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "First Ship",
+      "image": "illustracoes/first-ship.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_FirstShip",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Galactic Assault",
+      "image": "illustracoes/galactic-assault.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_Galactic_Assault",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Portfólio Carla Novaes",
+      "image": "illustracoes/portfolio-carla-novaes.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_CarlaNovaes",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Portfólio Bruna Vianna",
+      "image": "illustracoes/portfolio-bruna-vianna.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_brunavianna",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Envisia",
+      "image": "illustracoes/envisia.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_envisia",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Daniel Lins",
+      "image": "illustracoes/daniel-lins.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_daniel_lins",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Hot Dog Tiozão",
+      "image": "illustracoes/hot-dog-tiozao.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_hotdogTiozao",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Brasileirão 2024",
+      "image": "illustracoes/brasileirao-2024.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_Brasileirao2024",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Convite Barbie",
+      "image": "illustracoes/convite-barbie.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_ConviteBarbie",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Wiki Moderna",
+      "image": "illustracoes/wiki-moderna.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_WikiModerna",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Clone iFood",
+      "image": "illustracoes/clone-ifood.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "page_iFoodClone",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Clone Instagram",
+      "image": "illustracoes/clone-instagram.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_GameDev_cloneInstagram",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Clone Netflix",
+      "image": "illustracoes/clone-netflix.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "DIO_FrontEnd_Netflix",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Spotify — interface",
+      "image": "illustracoes/spotify-interface.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "Pages_Spotify",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Pão Gostoso",
+      "image": "illustracoes/pao-gostoso.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "pao_gostoso",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Clima Brasil",
+      "image": "illustracoes/clima-brasil.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "climaBrasil",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Calculadora",
+      "image": "illustracoes/calculadora.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "calculadora",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Conversor de Moedas",
+      "image": "illustracoes/conversor-de-moedas.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "ConversorMoedas",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Conversor de Temperatura",
+      "image": "illustracoes/conversor-de-temperatura.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "ConversorTemperatura",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Calculadora de Salário Líquido",
+      "image": "illustracoes/calculadora-de-salario-liquido.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "calcSalLiquido",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Calculadora de Área Pintada",
+      "image": "illustracoes/calculadora-de-area-pintada.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "CalcAreaPintada",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Calculadora de Dias Vividos",
+      "image": "illustracoes/calculadora-de-dias-vividos.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "CalcDiasVividos",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Comissão de Vendedores",
+      "image": "illustracoes/comissao-de-vendedores.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "ComissaoVendedores",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Calculadora de Combustível",
+      "image": "illustracoes/calculadora-de-combustivel.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "CalcCombustivel",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Calculadora de Diárias de Hotel",
+      "image": "illustracoes/calculadora-de-diarias-de-hotel.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "CalcDiariasHotel",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Signos",
+      "image": "illustracoes/signos.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "Signos",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Estações do Ano",
+      "image": "illustracoes/estacoes-do-ano.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "estacoes",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "RevendaShow A+B",
+      "image": "https://raw.githubusercontent.com/sammyfreitas/revendaShowAB/main/insta/inicial.png",
+      "kind": "imagem_do_repositorio",
+      "source": "https://github.com/sammyfreitas/revendaShowAB",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Restaurante do Arthur",
+      "image": "illustracoes/restaurante-do-arthur.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/restauranteArthur",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "MyPilas",
+      "image": "illustracoes/mypilas.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/mypilas",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Jornada Python Impressionador",
+      "image": "illustracoes/jornada-python-impressionador.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/jornadapython",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Detetive Digital — Segurança Digital",
+      "image": "illustracoes/detetive-digital-seguranca-digital.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/seguranca-digital",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Consulta de Placas — CarrierWeb",
+      "image": "illustracoes/consulta-de-placas-carrierweb.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/cw_placa",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "ManunteCare — Projeto orientado",
+      "image": "illustracoes/manuntecare-projeto-orientado.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/manuntecare",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "ViraTexto — Totem Acessível",
+      "image": "illustracoes/viratexto-totem-acessivel.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/totemAcessibilidade",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Fluxo Humano",
+      "image": "illustracoes/fluxo-humano.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/fluxo-humano",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Análise de Dados de Crédito",
+      "image": "https://raw.githubusercontent.com/sammyfreitas/analiseDadosCredito/main/img/dashboard_overview.png",
+      "kind": "imagem_do_repositorio",
+      "source": "https://github.com/sammyfreitas/analiseDadosCredito",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Teclabs Logística",
+      "image": "illustracoes/teclabs-logistica.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/teclabsinfo/teclabs-log",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "DocFlow OCR",
+      "image": "illustracoes/docflow-ocr.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/teclabsinfo/DocFlow",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "IA Educacional",
+      "image": "illustracoes/ia-educacional.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/IA_educacional",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Encantos Rio",
+      "image": "illustracoes/encantos-rio.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/encantosrio",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Cafeteria Fernanda",
+      "image": "illustracoes/cafeteria-fernanda.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/Cafeteria_Fernanda",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Kit Festa",
+      "image": "illustracoes/kit-festa.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/KitFesta",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "GDecor",
+      "image": "illustracoes/gdecor.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/gdecor",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Tabacaria Havana",
+      "image": "illustracoes/tabacaria-havana.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/tabacaria-havana",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Ser Cidadão",
+      "image": "illustracoes/ser-cidadao.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/sercidadao",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Oficina Segurança Digital",
+      "image": "illustracoes/oficina-seguranca-digital.svg",
+      "kind": "ilustracao_temporaria",
+      "source": "https://github.com/sammyfreitas/oficina-seg-digital",
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "MovieIA",
+      "image": "movieia-showcase.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Vitrine de Projetos",
+      "image": "vitrine.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "AfroEduca",
+      "image": "afroeduca-hub.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Bella Massas",
+      "image": "bellamassas-login.png",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Portal QDB",
+      "image": "qdb-login.png",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Existência em Jogo",
+      "image": "existencia.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Laboratório Virtual",
+      "image": "lab-virtual.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Laboratório Windows",
+      "image": "lab-windows.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "CriptoFind",
+      "image": "criptofind.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Beneficia People Analytics",
+      "image": "beneficia.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Simulador de Conta de Energia",
+      "image": "energia.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Projeto Deezer",
+      "image": "deezer.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "secureAR",
+      "image": "securear.jpg",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Laboratório de Hardware",
+      "image": "illustracoes/laboratorio-de-hardware.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "CarrierWeb — Integrações",
+      "image": "illustracoes/carrierweb-integracoes.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "CarrierWeb — QA e homologação",
+      "image": "illustracoes/carrierweb-qa-e-homologacao.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "CarrierWeb — IoT e telemetria",
+      "image": "illustracoes/carrierweb-iot-e-telemetria.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "FleetDesk — Qualidade de software",
+      "image": "illustracoes/fleetdesk-qualidade-de-software.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Simulador de Oficina",
+      "image": "simulador-oficina.webp",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Galeria ContemporArte",
+      "image": "contemporarte.webp",
+      "kind": "imagem_existente",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": false
+    },
+    {
+      "name": "Laboratório do Prof. Pardal",
+      "image": "illustracoes/laboratorio-do-prof-pardal.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Laboratório Virtual de Redes",
+      "image": "illustracoes/laboratorio-virtual-de-redes.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "PoteCerto",
+      "image": "illustracoes/potecerto.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Automação de testes",
+      "image": "illustracoes/automacao-de-testes.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Chatbot — Jornada Python",
+      "image": "illustracoes/chatbot-jornada-python.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Ecossistema Jarvis",
+      "image": "illustracoes/ecossistema-jarvis.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Assistente do Portal QDB",
+      "image": "illustracoes/assistente-do-portal-qdb.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Chuveiro com microgeração hidráulica",
+      "image": "illustracoes/chuveiro-com-microgeracao-hidraulica.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Guarda-sol com carregador solar",
+      "image": "illustracoes/guarda-sol-com-carregador-solar.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Aviso de fim do ciclo da máquina de lavar",
+      "image": "illustracoes/aviso-de-fim-do-ciclo-da-maquina-de-lavar.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    },
+    {
+      "name": "Monitoramento da caixa d’água",
+      "image": "illustracoes/monitoramento-da-caixa-d-agua.svg",
+      "kind": "ilustracao_temporaria",
+      "source": null,
+      "image_verified": true,
+      "real_screenshot_needed": true
+    }
+  ]
+}
