@@ -1,0 +1,1368 @@
+{
+  "updated_at": "2026-12-15",
+  "note": "Inventário de repositórios, não contagem de projetos. Validar autoria, duplicidade e estado antes de incluir no catálogo público.",
+  "sources": [
+    {
+      "scope": "user:sammyfreitas",
+      "found": 192,
+      "items": [
+        {
+          "repository": "sammyfreitas/sammyfreitas",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DigitalOne",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_GameMario",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Unicesumar_EngSoftware",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/SenaiMaracana",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_OpSistRedes_QUA02232024U153",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/ConversorTemperatura",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/calculadora",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/ConversorMoedas",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Notaplay",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/portfolio-v1",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/AfroEduca",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/pao_gostoso",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Pottencial.NetDev",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_SnakeGame",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Laboratorio-Hardware",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/vitrine-projetos",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Python-Developer",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/portfolio",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/CalcDiariasHotel",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/calculoarea",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_Dino",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_hotdogTiozao",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Curso_CSharp_ControlandoFluxoExecucao",
+          "branch": "master",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/BootcampDio-ProjetoEstacionamento",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/bruna",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_pong",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/CalcDiasVividos",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/anthony",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO-ScrumMaster",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_OrangeTechInter_BackEnd",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/restauranteArthur",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/FullCycle",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_BootCamps_Desafios",
+          "branch": "master",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/imc",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/moveo-ai-movie-catalog",
+          "branch": "master",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/brasileirao2026",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/climaBrasil",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/oficina-sos-pc",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/portfolioSite",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_MRV-FullStackDeveloper",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Orbi_WebGamesDev",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/profile",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Downloads",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Signos",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/celsius",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_TQI_FullStackDeveloper",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_BancoPan_JavaDev",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_game-space-shooter",
+          "branch": "master",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_ADMBD",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/UC-TECNOLOGIA-INFORMA-O",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/portfolio-v2",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/teste",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/album-copa-2026",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_cloneInstagram",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/dados-viciados",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/laboratorio-virtual-redes",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/lotus",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/criptofind",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/simulador-conta-energia",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_PowerBI_APP22782024U003",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_Brasileirao2024",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/encantosrio",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/MiniCamp_XPE_calculoIMC",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/ADA_TECH_SantanderCoders_2023",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/AnthonyFreitas",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_NTTDATA-QABeginner-3",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/x",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/PAGINA1",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/UC-Ferramentas-de-Internet",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/Laboratorio-Windows",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/oabmaisdiversidade",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/calculadoraimc",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/UC-SISTEMAS-OPERACIONAIS",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/Senai_OpSistRedes_QUA02382025U027",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_Galactic_Assault",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/racing",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/oficina-redes",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Pages_Spotify",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Laboratorio_Virtual",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Formacao_HTML_WebDev",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/refatoreme",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/primeiraLanchonete",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/provaFerramentasEscritorio",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/manuntecare",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/tabela-brasileirao-jota321",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/oficina-seg-digital",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/jornadapython",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/CalcAreaPintada",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/WorkshopChatGPT",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/FrontEnd-Essencial",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/analiseDadosCredito",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/aula3",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/totemAcessibilidade",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Formacao_CSS_WebDev",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/tabacaria-havana",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/papel_inteligente",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Todos_os_Desafios",
+          "branch": "master",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/projeto-deezer",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_ModeloFront",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_NTT_DATA_Diversidade",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_OpComputador_QUA00952024U207",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/UC-Inteligencia_Artificial_GenIA",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/Cafeteria_Fernanda",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/criptografia-simples",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_InfraRedes_QUA03682024U008",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/MontagemManutencao",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/grow-a-garden-dev",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/cw_placa",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/fluxo-humano",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_daniel_lins",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/formasG",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_OrangeTechInter_FrontEnd",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/github-profile-trophy",
+          "branch": "master",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_Genius",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/contemporarte",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/revendaShowAB",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_envisia",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/KitFesta",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/secureAR",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_SantanderCodeGirls",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_FrontEnd_morphing_transitions",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/projetosFrontend2023.02",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Jogo",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_JavaScriptGameDeveloper",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Proj_Integrador",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/FullStack_FullCicle_CodeEducation",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/ComissaoVendedores",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/UC-Ferramentas-de-Escritorio",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/airhockey-gamelab",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GFT_QualityAssurance-1",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Formacao_PowerBI_Analyst",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_AD_Light",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/frequenciaIgreja",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/estacoes",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_ConviteBarbie",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_brunavianna",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_FormUXDesigner",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_FirstShip",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/MiniCamp_XPE_megasena_v1",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Inter_FrontEnd",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_PotenciaTechIfood",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/revisor",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/calcIMCU039",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_JogoDaVelha",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_bancopan_java",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GameDev_toupeira",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_GFT_QualityAssuranceforWoman",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_FrontEnd_QUA02492023O22",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/minha-lanchonete",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/CapacitacaoPowerBI",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/tintas",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/poolUltimate-GameLab",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/laboratorio-virtual-v2",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/mundo-senai-2026",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/AulasJavaScript",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/SENAI_Excel_BD",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_Pokedex",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_FrontEnd_Netflix",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/mypilas",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_FrontEnd_QUA02492025O039",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/JaoRosa",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Site-negocio-Local-emanoel",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/testaApi",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/batalhapokemon",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/beneficia-people-analytics",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_inter-frontend-developer",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Proj_Salao",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/boletim",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_CarlaNovaes",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_WorkshopTI",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/IA_educacional",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/convmoedas",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/gdecor",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/existencia-em-jogo",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/UC-LOGICA-DE-PROGRAMACAO",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/smartglass-seguro-GPSenai2026-GuardioesDigitais",
+          "branch": "dev",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_iFoodClone",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_Tutorial-GitHub",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "sammyfreitas/CalcCombustivel",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/Senai_BackEnd_QUA03062025U030",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/SENAI_EXCEL_AVANCADO",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/page_WikiModerna",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/SENAI_BackEnd",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/TonyLanchonete",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/trilha-python-dio",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/oficina-automacao",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/seguranca-digital",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/DIO_NTTData_JavaAvancado",
+          "branch": "master",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/sinesp-api-master",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/calcSalLiquido",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        },
+        {
+          "repository": "sammyfreitas/sercidadao",
+          "branch": "main",
+          "description": "",
+          "visibility": "public"
+        }
+      ]
+    },
+    {
+      "scope": "org:GameLabTeclabs",
+      "found": 10,
+      "items": [
+        {
+          "repository": "GameLabTeclabs/poolultimate-gamelab",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/gamelab-template",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/gamelab-air-hockey",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/gamelab-snake",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/gamelab-engine",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/gamelab-space-shooter",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/dados-viciados",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/caverna-do-dragao",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/pokedex",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "GameLabTeclabs/gamelab-genius",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "scope": "org:teclabsinfo",
+      "found": 7,
+      "items": [
+        {
+          "repository": "teclabsinfo/simulador-oficina",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "teclabsinfo/teclabs-log",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "teclabsinfo/bellamassas",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "teclabsinfo/DocFlow",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "teclabsinfo/pote-certo",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "teclabsinfo/site-institucional",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "teclabsinfo/MovieIA",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "scope": "org:anthonySenai",
+      "found": 2,
+      "items": [
+        {
+          "repository": "anthonySenai/backEnd",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonySenai/operadorSistemasRedes",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        }
+      ]
+    },
+    {
+      "scope": "org:anthonyFreitas78",
+      "found": 11,
+      "items": [
+        {
+          "repository": "anthonyFreitas78/jarvis-qdb",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/qdb-whatsapp-collector",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/jarvis-core",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/enfermeira-joy",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/jarvis-shared",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/qdb",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/portalqdb",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/jarvis-ecosystem",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/Mestrado-Sistemas-inteligentes",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/jarvis-financeiro",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        },
+        {
+          "repository": "anthonyFreitas78/jarvis-personal",
+          "branch": "main",
+          "description": "",
+          "visibility": "private"
+        }
+      ]
+    }
+  ]
+}
